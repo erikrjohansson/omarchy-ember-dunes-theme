@@ -31,7 +31,7 @@ omarchy theme remove ember-dunes
 - Windows, menus and notifications in a warm black, with the ridges' copper glow as the accent.
 - Terminal colors taken from the wallpaper: copper, warm sand and the slate light on the upper dunes.
 - A top bar that follows your Omarchy bar setting.
-- GTK 3 / GTK 4 styling and yellow Yaru folder icons.
+- GTK 3 / GTK 4 styling.
 - Application configs derive from `colors.toml` through Omarchy templates.
 
 ## Wallpapers
